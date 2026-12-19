@@ -8,6 +8,6 @@ model = ChatGroq(
     temperature=0
 )
 
-result = model.invoke("Who is the Prime Minister of India?", temperature=0.7, max_completion_tokens=10)
+result = model.invoke("Who is the Prime Minister of India?", temperature=1.5)
 #invoke method takes a string as input and returns a string as output. It also takes optional parameters like temperature and max_completion_tokens which are used to control the output of the model.
-print(result)
+print(result.content)

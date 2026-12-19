@@ -26,3 +26,4 @@ result = chain.invoke({"topic":"Ramayana"})
 print(result)
 
 chain.get_graph().print_ascii()
+#Gives the flowchart of the chain pipeline

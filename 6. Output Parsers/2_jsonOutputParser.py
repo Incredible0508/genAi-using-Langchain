@@ -21,3 +21,8 @@ result = model.invoke(prompt)
 final_result = parser.parse(result.content)
 print(final_result)
 print(type(final_result))
+
+
+##you can also use
+# chain = template | model | parser
+# result = chain.invoke()

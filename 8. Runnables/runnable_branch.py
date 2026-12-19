@@ -28,3 +28,4 @@ branch_chain = RunnableBranch(
 final_chain = RunnableSequence(joke_generator, branch_chain)
 
 print(final_chain.invoke({"topic": "school"}))
+
